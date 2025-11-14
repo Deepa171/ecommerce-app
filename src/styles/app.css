@@ -1,0 +1,28 @@
+body {
+  background: #f8f9fa;
+  color: #212529;
+}
+
+.product-img {
+  height: 180px;
+  object-fit: contain;
+}
+
+.dark-theme {
+  background: #121212 !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-theme .card {
+  background: #1e1e1e;
+  color: #eaeaea;
+}
+
+.navbar-light.bg-light {
+  transition: background .2s;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+  .product-img { height: 140px; }
+}
